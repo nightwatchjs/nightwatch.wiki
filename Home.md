@@ -1,1 +1,1 @@
-Welcome to the node-webdriverjs wiki!
+Welcome to the Nightwatch.js wiki!
