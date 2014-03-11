@@ -32,6 +32,8 @@ If you want to persist the Firebug panels you can do that also inside `about:con
 * Net panel: `extensions.firebug.net.enableSites`
 * Cookies panel: `extensions.firebug.cookies.enableSites`
 
+If you want Firebug to show up by default check the option **On for All Web Pages** from the Firebug menu.
+
 Exit Firefox for now.
 
 ### 3) Configure Nightwatch to use the new profile
