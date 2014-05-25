@@ -1,4 +1,4 @@
-## Running tests in Safari
+### Getting started
 
 Starting with Selenium 2.30.0, the SafariDriver comes bundled with the Selenium server. There's no need for any extra setup, just set the `browserName` to `safari` in your `desiredCapabilities`, e.g.:
 
