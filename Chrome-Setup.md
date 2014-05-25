@@ -26,3 +26,15 @@ This is a list of all the Chrome-specific desired capabilities, which all are un
 For a complete list of supported Chrome capabilities please refer to [ChromeDriver Capabilities](https://sites.google.com/a/chromium.org/chromedriver/capabilities)
 
 ### Command Line Switches
+A full list of command line switches for Chrome is available [**here**](http://peter.sh/experiments/chromium-command-line-switches/). To use set the switch in your desiredCapabilities in your `nightwatch.json`, e.g.:
+
+```js
+"desiredCapabilities" : {
+  "browserName" : "chrome",
+  "javascriptEnabled" : true,
+  "acceptSslCerts" : true,
+  "ChromeOptions" : {
+    "args" : ["start-fullscreen"]
+  }
+}
+```
