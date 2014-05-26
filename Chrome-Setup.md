@@ -33,7 +33,7 @@ A full list of command line switches for Chrome is available [**here**](http://p
   "browserName" : "chrome",
   "javascriptEnabled" : true,
   "acceptSslCerts" : true,
-  "ChromeOptions" : {
+  "chromeOptions" : {
     "args" : ["start-fullscreen"]
   }
 }
