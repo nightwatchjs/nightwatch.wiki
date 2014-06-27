@@ -14,6 +14,8 @@ C:\"Program Files (x86)"\"Mozilla Firefox"\firefox -p
 
 Chose the "Create Profile" option in the dialog that appears and give this profile a name that makes sense, for instance: "webdriver".
 
+For more info on Firefox profile management head on to: https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles.
+
 ### 2) Configure the new profile
 Start Firefox with the newly created profile as shown in the previous step.
 
