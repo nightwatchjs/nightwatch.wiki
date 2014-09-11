@@ -1,4 +1,4 @@
-Welcome to the Nightwatch.js wiki. Here you might find guides or tutorials regarding specific details of using Nightwatch.
+Welcome to the Nightwatch.js wiki. Here you can find guides or tutorials regarding specific details of using Nightwatch.
 
 ### Browser specific settings
 * [Chrome Setup](https://github.com/beatfactor/nightwatch/wiki/Chrome-Setup)
