@@ -38,3 +38,12 @@ A full list of command line switches for Chrome is available [**here**](http://p
   }
 }
 ```
+
+### Chrome running in a Docker container
+If you happen to be running Chrome inside a [Docker](https://www.docker.com/) container, remember to also include this in your `desiredCapabilities` otherwise the Chromedriver will have problems accessing the Chrome binary.
+
+```js
+"chromeOptions" : {
+  "args" : ["--no-sandbox"]
+} 
+```
