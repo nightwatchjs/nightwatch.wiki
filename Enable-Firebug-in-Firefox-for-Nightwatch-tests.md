@@ -39,6 +39,8 @@ If you want Firebug to show up by default check the option **On for All Web Page
 Exit Firefox for now.
 
 ### 3) Configure Nightwatch to use the new profile
+
+#### Using nightwatch.json
 Open your `nightwatch.json` file and in your `test_settings` add a property called `firefox_profile` under the desired environment (e.g. `"default"`). Set this property to the new firefox profile name you have created in step 1 (e.g. "webdriver").
 
 ```json
@@ -50,6 +52,10 @@ Open your `nightwatch.json` file and in your `test_settings` add a property call
   }
 }
 ```
+
+#### When running selenium-server-standalone.jar manually
+Add `-Dwebdriver.firefox.profile=webdriver` to the command line arguments. E.g.:
+`/usr/bin/java -jar /opt/selenium/selenium-server-standalone-2.46.0.jar -Dwebdriver.firefox.profile=webdriver`
 
 That should do it.
 
