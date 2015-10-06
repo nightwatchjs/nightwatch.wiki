@@ -12,7 +12,7 @@ Launch the firefox from the command-line with the `-p` switch:
 C:\"Program Files (x86)"\"Mozilla Firefox"\firefox -p
 ```
 
-Chose the "Create Profile" option in the dialog that appears and give this profile a name that makes sense, for instance: "webdriver".
+Chose the "Create Profile" option in the dialog that appears and give this profile a name that makes sense, for instance: `"nightwatch"`.
 
 For more info on Firefox profile management head on to: https://support.mozilla.org/en-US/kb/profile-manager-create-and-remove-firefox-profiles.
 
@@ -41,14 +41,24 @@ Exit Firefox for now.
 ### 3) Configure Nightwatch to use the new profile
 
 #### Using nightwatch.json
-Open your `nightwatch.json` file and in your `test_settings` add a property called `firefox_profile` under the desired environment (e.g. `"default"`). Set this property to the new firefox profile name you have created in step 1 (e.g. "webdriver").
+Open your `nightwatch.json` file and in your configure your selenium `cli_args` settings as detailed here: http://nightwatchjs.org/guide#selenium-settings. For the firefox profile you need to define `webdriver.firefox.profile`, e.g.:
+
+```json
+"selenium" : {
+  "cli_args" : {
+    "webdriver.firefox.profile" : "nightwatch"
+  }
+}
+```
+
+You can also define the `cli_args` per environment, like so:
 
 ```json
 "test_settings" : {
   "default" : {
-    ...
-    "firefox_profile" : "webdriver",
-    ...
+    "cli_args" : {
+      "webdriver.firefox.profile" : "nightwatch"
+    }
   }
 }
 ```
