@@ -12,7 +12,10 @@ Mark
 
 **2) Install Node.js**  
 * Under C:\dev create a new folder called **nodejs**.  
-* Go to [http://nodejs.org/](http://nodejs.org/) and install **nodejs** in the new folder, ensure you include the **npm** tool in your installation.  
+* Go to [http://nodejs.org/](http://nodejs.org/) and install **nodejs** in the new folder, ensure you include the **npm** tool in your installation.
+**npm** tool installed with nodejs is very old, and needs to be updated. 
+In a command window type "npm install npm -g", -g flag is for global
+  
 
 
 **3) Install nightwatch.js**  
