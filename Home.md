@@ -11,6 +11,7 @@ Welcome to the Nightwatch.js wiki. Here you can find guides or tutorials regardi
 ### Running/debugging Nightwatch tests
 * [Enable Firebug in Firefox for Nightwatch tests](https://github.com/beatfactor/nightwatch/wiki/Enable-Firebug-in-Firefox-for-Nightwatch-tests)
 * [Debugging Nightwatch tests in WebStorm](https://github.com/beatfactor/nightwatch/wiki/Debugging-Nightwatch-tests-in-WebStorm)
+* [Debugging Nightwatch test in Visual Studio] (https://github.com/nightwatchjs/nightwatch/wiki/Debugging-Nightwatch-tests-in-Visual-Studio)
 
 ### Walkthrough  
 * [Windows Quick-Start Guide](https://github.com/beatfactor/nightwatch/wiki/Windows-Quick-Start)
