@@ -1,6 +1,10 @@
 ### Getting started
 
-Starting with Selenium 2.30.0, the SafariDriver comes bundled with the Selenium server. There's no need for any extra setup, just set the `browserName` to `safari` in your `desiredCapabilities`, e.g.:
+Starting with Selenium 2.45.0, the SafariDriver acts as an extension to the Safari browser which can be downloaded [here][1]. The name is 'SafariDriver.safariextz', download the one from the version folder that matches the version of Selenium you're using. 
+
+Now, open Safari and from the File menu choose `Open file` and point Safari to the SafariDriver extension package you just downloaded. Make sure it's enabled (should be by default).
+
+You can now use Safari as you would any other browser; just set the `browserName` to `safari` in your `desiredCapabilities`, e.g.:
 
 ```json
 "desiredCapabilities" : {
@@ -15,3 +19,5 @@ See the [DesiredCapabilities](https://code.google.com/p/selenium/wiki/DesiredCap
 
 ### Safari Driver
 More info about the Safari Driver can be found on the [SafariDriver office page](https://code.google.com/p/selenium/wiki/SafariDriver).
+
+[1]: http://selenium-release.storage.googleapis.com/index.html
