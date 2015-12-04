@@ -2,7 +2,7 @@
 
 Starting with Selenium 2.45.0, the SafariDriver acts as an extension to the Safari browser which can be downloaded [here][1]. The name is 'SafariDriver.safariextz', download the one from the version folder that matches the version of Selenium you're using. 
 
-Now, open Safari and from the File menu choose `Open file` and point Safari to the SafariDriver extension package you just downloaded. Make sure it's enabled (should be by default).
+Now, open Safari and from the File menu choose `Open File` and point Safari to the SafariDriver extension package you just downloaded. Make sure it's enabled (should be by default).
 
 You can now use Safari as you would any other browser; just set the `browserName` to `safari` in your `desiredCapabilities`, e.g.:
 
