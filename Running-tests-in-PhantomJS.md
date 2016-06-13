@@ -18,4 +18,4 @@ Running tests in PhantomJS is possible with the aid of [GhostDriver](https://git
 
 ### More Info
 
-For more info about GhostDriver and its specific capabilities, please refer to the office [GhostDriver Project](https://github.com/detro/ghostdriver).
+For more info about GhostDriver and its specific capabilities, please refer to the official [GhostDriver Project](https://github.com/detro/ghostdriver).
