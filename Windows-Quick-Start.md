@@ -49,7 +49,7 @@ Basic set-up is now complete!
 * Open a new console window.  
 * Navigate to **C:\Dev\nightwatch\node_modules\nightwatch\**  
 * Run **all** example tests by typing `node nightwatch.js`  
-* Run a **group** group of tests by typing `node nightwatch.js -g google`  
+* Run a **group** of tests by typing `node nightwatch.js -g google`  
 * Run a **single** test by typing `node nightwatch.js -t examples/tests/nightwatch.js`  
 
 You are now ready to start modifying the installation and adding your own test libraries.  
