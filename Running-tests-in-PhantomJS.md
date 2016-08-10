@@ -12,9 +12,11 @@ Running tests in PhantomJS is possible with the aid of [GhostDriver](https://git
   "javascriptEnabled" : true,
   "acceptSslCerts" : true,
   "phantomjs.binary.path" : "/path/to/phantomjs",
-  "phantomjs.cli.args" : ["--version"]
+  "phantomjs.cli.args" : []
 }
 ```
+
+Use `phantomjs.cli.args` array to pass arguments directly. E.g. '--ignore-ssl-errors=true'.
 
 ### More Info
 
