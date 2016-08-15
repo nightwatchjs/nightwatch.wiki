@@ -14,3 +14,6 @@ You can setup Nightwatch to debug through WebStorm IDE. Here's how to do this:
 ### Run Tests
 1. Click Run
 2. Debug "Nightwatch"
+
+-- 
+Debugging tests is not supported when running in parallel, since a test worker is a separate node process.
