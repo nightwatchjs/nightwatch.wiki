@@ -1,7 +1,9 @@
 You can setup Nightwatch to run/debug through IntelliJ IDE. Here's how to do this:
 
 (Skip this step if have Node.js plugin installed in your IntelliJ)
-### Node.js will be needed to run Nightwatch test cases. Since Node.js plugin doesn't come with IntelliJ IDE by default it will need to be added. To do so:
+Node.js will be needed to run Nightwatch test cases. Since Node.js plugin doesn't come with IntelliJ IDE by default it will need to be added. 
+
+### Add Node.js to IntelliJ
 
 1. Open the Settings/Preferences dialog.
 2. In the left-hand pane, select Plugins.
@@ -11,7 +13,7 @@ You can setup Nightwatch to run/debug through IntelliJ IDE. Here's how to do thi
 7. Click Close.
 8. Click OK in the Settings dialog and restart IntelliJ IDEA for the changes to take effect.  
 
-### Now Create New Configuration to run/debug test : 
+### New Configuration to run/debug test : 
 
 1. Click Run in the main toolbar
 2. Edit Configurations
@@ -25,7 +27,8 @@ You can setup Nightwatch to run/debug through IntelliJ IDE. Here's how to do thi
 
 ### Run/Debug Tests
 
-Click Run
-Debug "Nightwatch"
+1. Click Run
+1. Debug "Nightwatch"
 
+--------------------------------------------------------------------------------------------
 Debugging tests is not supported when running in parallel, since a test worker is a separate node process.
