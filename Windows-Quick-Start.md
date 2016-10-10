@@ -43,7 +43,7 @@ Basic set-up is now complete!
 **6) Start Selenium**  
 * Open a console window (or reuse the one from step 3) and navigate to: **C:\Dev\nightwatch\node_modules\nightwatch\lib**
 * Now type `java -jar sel-serv.jar` to start Selenium Server.  
-* Open Firefox and navigate to `http://localhost:4444/` to check the server is up (ignore the 403 error).  
+* Open Firefox and navigate to `http://localhost:4444/wd/hub` to check the server is up.  
 
 **7) Run some tests!**
 * Open a new console window.  
