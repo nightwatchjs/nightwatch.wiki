@@ -3,6 +3,7 @@ Welcome to the Nightwatch.js wiki. Here you can find guides or tutorials regardi
 ### Browser specific settings
 * [Chrome Setup](https://github.com/beatfactor/nightwatch/wiki/Chrome-Setup)
 * [Internet Explorer Setup](https://github.com/beatfactor/nightwatch/wiki/Internet-Explorer-Setup)
+* [Microsoft Edge Browser Setup](https://github.com/nightwatchjs/nightwatch/wiki/Microsoft-Edge-Browser-Setup)
 * [Running tests in Safari](https://github.com/beatfactor/nightwatch/wiki/Running-tests-in-Safari)
 * [Opera Setup](https://github.com/beatfactor/nightwatch/wiki/Opera-Setup)
 * [Running tests in PhantomJS with Ghost Driver](https://github.com/beatfactor/nightwatch/wiki/Running-tests-in-PhantomJS)
