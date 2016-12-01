@@ -333,3 +333,5 @@ module.exports = {
 ```
 
 Here, you can see that the `myCommand()` page object command's `console.log()` is called immediately when the function is called, putting its output between the two lines of output in the test case, unlike the results seen with normal custom commands.  The other hand, the page object command `myQueuedCommand()` exhibits the custom command behavior because it was wrapped in a `perform()`, the code then being called during command queue traversal.
+
+Note: if your page object command is only calling other commands which are, themselves, queued, there is no need to wrap them in a `perform()`.
