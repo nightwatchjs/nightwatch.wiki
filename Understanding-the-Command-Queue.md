@@ -257,3 +257,77 @@ Let's rundown of how this set of commands would play out in a test case, startin
 ```
 
 Callbacks (inline), like the commands themselves, are executed in the same order they're read in the code.  So even though the `perform()` command itself is added to the queue before the `text2` defining `getValue()` call is, its callback doesn't execute until after `text2` has been defined in that `getValue()`'s callback.
+
+### Custom Commands in the Command Queue
+
+When you create a custom Nightwatch command, either in its function or class-based form, the code in that command is automatically deferred and executed during command queue traversal rather than being called when the command function is called in the test code.  This acts as if the code is automatically wrapped in a `perform()`.
+
+```js
+// custom command module myCustomCommand.js
+
+module.exports = function myCustomCommand () {
+  console.log('Custom command'); // logged during queue traversal, not when called
+};
+```
+
+```js
+// test using custom command
+
+module.exports = {
+  'custom command': function (browser) {
+    console.log('Calling custom command');
+    browser.myCustomCommand();
+    console.log('Called custom command');
+};
+
+// Output:
+//-> Calling custom command
+//-> Called custom command
+//-> Custom command
+```
+
+Notice that the `console.log()` calls in the test case get called immediately when the test case function is run, while the custom command `console.log()` isn't seen until after, when the custom command is run within the command queue.
+
+Custom page object commands do not have this same behavior.  They are not automatically added to the queue and instead have their code run immediately when called.  If you'd like custom page object commands to be run in the command queue, you should wrap them in a `perform()` command yourself.
+
+```js
+// page object module myPageObject.js
+
+module.exports = {
+  elements: {},
+  commands: [
+    {
+      myCommand: function () {
+        console.log('Page object command as method'); // called immediately
+      },
+      myQueuedCommand: function () {
+        this.api.perform(function () {
+          console.log('Page object command as queued command'); // called in queue
+        }.bind(this)); // ensure `this` in perform is still page object
+      }
+    }
+  ]
+};
+```
+
+```js
+// test using page object commands
+
+module.exports = {
+  'page object commands': function (browser) {
+    var myPageObject = browser.page.myPageObject();
+
+    console.log('Calling page object commands');
+    myPageObject.myCommand();
+    myPageObject.myQueuedCommand();
+    console.log('Called page object commands');
+};
+
+// Output:
+//-> Calling page object commands
+//-> Page object command as method
+//-> Called page object commands
+//-> Page object command as queued command
+```
+
+Here, you can see that the `myCommand()` page object command's `console.log()` is called immediately when the function is called, putting its output between the two lines of output in the test case unlike with normal custom commands.  The other page object command, `myQueuedCommand()`, exhibits the custom command behavior because it was wrapped in a `perform()`, the code then being called during command queue traversal.
