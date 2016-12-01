@@ -288,7 +288,9 @@ module.exports = {
 
 Notice that the `console.log()` calls in the test case get called immediately when the test case function is run, while the custom command `console.log()` isn't seen until after, when the custom command is run within the command queue.
 
-Custom page object commands do not have this same behavior.  They are not automatically added to the queue and instead have their code run immediately when called.  If you'd like custom page object commands to be run in the command queue, you should wrap them in a `perform()` command yourself.
+#### Page Object Commands in the Command Queue
+
+Page object commands do not share the queuing behavior of custom commands.  Their code is not automatically added to the queue, and is instead run immediately when called.  If you'd like custom page object commands to be run in the command queue, you should wrap them in a `perform()` command.
 
 ```js
 // page object module myPageObject.js
@@ -330,4 +332,4 @@ module.exports = {
 //-> Page object command as queued command
 ```
 
-Here, you can see that the `myCommand()` page object command's `console.log()` is called immediately when the function is called, putting its output between the two lines of output in the test case unlike with normal custom commands.  The other page object command, `myQueuedCommand()`, exhibits the custom command behavior because it was wrapped in a `perform()`, the code then being called during command queue traversal.
+Here, you can see that the `myCommand()` page object command's `console.log()` is called immediately when the function is called, putting its output between the two lines of output in the test case, unlike the results seen with normal custom commands.  The other hand, the page object command `myQueuedCommand()` exhibits the custom command behavior because it was wrapped in a `perform()`, the code then being called during command queue traversal.
