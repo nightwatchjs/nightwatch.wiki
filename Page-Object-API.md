@@ -79,7 +79,7 @@ module.exports = {
   
   elements: {
   
-    // shorthand
+    // shorthand, specifies selector
     mySubmitButton: 'input[type=submit]'
     
     // full
@@ -97,7 +97,7 @@ module.exports = {
     }
   ],
   
-  // object version
+  // object version (best considered immutable)
   props: {
     myPauseTime: 1000
   },
@@ -124,7 +124,7 @@ module.exports = {
         }
       ],
       
-      // function version
+      // function version (recommended)
       props: function () {
         return {
           myLogoX: 10,
@@ -220,7 +220,7 @@ As element commands - commands that find and operate on elements - they're added
 Element instances encapsulate the definition used to handle element selectors.  Generally you won't need to access them directly, instead refering to them using their `@`-prefixed names for selector arguments, but they are available through a page object or section's `elements` property.
 
 
-### Enhanced Page Object Instance Properties
+### Enhanced Element Instance Properties
 
 | Name | Type | Description |
 |---|---|---|
@@ -259,10 +259,10 @@ var mySection = myPageObject.section.MySection; // from a `sections: {}` block i
 
 Page object commands are implemented differently from your standard, custom Nightwatch commands.  Key differences include:
 
-* Page object commands are defined within page object modules.  They can be in the module root object within the `commands` list or within section definitions (also in a `commands`), but only exist for the definition they're within.  Page object commands in the module root commands are not available in child sections and section commands are not available in parent sections or the root page object.  Custom Nightwatch commands are available in the standard Nightwatch command API (the "client" or "browser" object), every page object, and every page object section.
-* Page object command context (the value of `this`) is the page object (for sections its the section object).  The page object command API is limited to the page object API (see [Enhanced Page Object Instances](#enhanced-page-object-instances)). To access other commands, you must do so through `this.api`, though those methods do not have access to the page object's element selectors (using `@`) as they are called outside the context of the page object.
-* Page object commands are not called from within the command queue.  Code in a page object command is executed immediately when the function is called.  Custom Nightwatch command code is run when the command is executed in the command queue (while the test is running).  Page object commands can be considered "methods" more than "commands".
-* Page object commands _must_ return a value for chaining.  This can be whatever you want, but it's recommended you stick to `this` to allow your commands to be chained in the context of the page object instance.  Custom Nightwatch commands inherently always return the current command context (you don't need to explicitly return anything yourself).
+* *Access:* Page object commands are defined within page object modules.  They can be in the module root object within the `commands` list or within section definitions (also in a `commands`), but only exist for the definition they're within.  Page object commands in the module root commands are not available in child sections and section commands are not available in parent sections or the root page object.  Custom Nightwatch commands are available in the standard Nightwatch command API (the "client" or "browser" object), every page object, and every page object section.
+* *Context:* Page object command context (the value of `this`) is the page object (for sections its the section object).  The page object command API is limited to the page object API (see [Enhanced Page Object Instances](#enhanced-page-object-instances)). To access other commands, you must do so through `this.api`, though those methods do not have access to the page object's element selectors (using `@`) as they are called outside the context of the page object.
+* *Execution:* Page object commands are not called from within the command queue.  Code in a page object command is executed immediately when the function is called.  Custom Nightwatch command code is run when the command is executed in the command queue (while the test is running).  Page object commands can be considered "methods" more than "commands".
+* *Chaining:* Page object commands _must_ return a value for chaining.  This can be whatever you want, but it's recommended you stick to `this` to allow your commands to be chained in the context of the page object instance.  Custom Nightwatch commands inherently always return the current command context (you don't need to explicitly return anything yourself).
   * Nightwatch commands called from the standard command API returns the "browser" or "client" api object
   * Nightwatch commands called from a page object returns the page object
   * Nightwatch commands called from a page object section returns the section
