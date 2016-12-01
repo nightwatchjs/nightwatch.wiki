@@ -226,7 +226,7 @@ Element instances encapsulate the definition used to handle element selectors.  
 |---|---|---|
 | `name` | string | The name of the element as defined by its key in the parent section or the page object's `elements` definition.  This is the same name used with the `@` prefix in selector arguments for page object commands that refer to the element. |
 | `locateStrategy` | string | The locate strategy to be used with `selector` when finding the element within the DOM. |
-| `parent` | Object | [Internal] A reference to the parent object instance.  This is the parent section or the page object that contained the definition for this object. |
+| `parent` | Object | A reference to the parent object instance.  This is the parent section or the page object that contained the definition for this object. |
 | `selector` | string | The selector string used to find the element in the DOM. |
 
 
@@ -252,7 +252,7 @@ var mySection = myPageObject.section.MySection; // from a `sections: {}` block i
 | `props` | Object | _Same as Page instances._ |
 | `section` | Object | _Same as Page instances._ |
 | `selector` | string | _Same as Element instances._ |
-| `parent` | Object | [Internal] _Same as Element instances._ |
+| `parent` | Object | _Same as Element instances._ |
 
 
 ## Enhanced Page Object Commands
