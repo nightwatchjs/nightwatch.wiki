@@ -157,7 +157,7 @@ Every time a factory function like `MyPage` above is called, a new instance of t
 | Name | Type | Description |
 |---|---|---|
 | `api` | Object | A reference providing access to the full Nightwatch command API, usually known as "client" or "browser" in test cases. This is used to access those commands that are not part of the subset of commands within the page object API. |
-| `client` | Object | [Internal] A referenece to the Nightwatch instance (not to be confused with the "client" or "browser" object which contains the command API). |
+| `client` | Object | [Internal] A reference to the Nightwatch instance (not to be confused with the "client" or "browser" object which contains the command API). |
 | `commandLoader` | Function | [Internal] Used during page object construction to add commands to the page object API. |
 | `elements` | Object | A map of Element objects (see [Enhanced Element Instances](#enhanced-element-instances)) used by element selectors. |
 | `name` | string | The name of the page object as defined by its module name (not including the extension).  This is the same name used to access the page object factory from the `page` reference in the command API. |
@@ -217,7 +217,7 @@ As element commands - commands that find and operate on elements - they're added
 
 ## Enhanced Element Instances
 
-Element instances encapsulate the definition used to handle element selectors.  Generally you won't need to access them directly, instead refering to them using their `@`-prefixed names for selector arguments, but they are available through a page object or section's `elements` property.
+Element instances encapsulate the definition used to handle element selectors.  Generally you won't need to access them directly, instead referring to them using their `@`-prefixed names for selector arguments, but they are available through a page object or section's `elements` property.
 
 
 ### Enhanced Element Instance Properties
@@ -269,4 +269,83 @@ Page object commands are implemented differently from your standard, custom Nigh
 
 ## Legacy Page Object Modules
 
-TODO
+Legacy page objects are far simpler than enhanced page objects.  Legacy page objects simply act as an abstraction of functionality kept separate from other commands.  They inherit no other Nightwatch commands, not even custom commands.  They are limited to the definition you provide for them.
+
+Legacy page object modules are defined either as an object or a function.  Object definitions represent the object returned by the page object factory from the `page` object (each factory call returning the same object). Function definitions are called in the context of a constructor (the function itself _not_ being the constructor) used to create the object returned by the page object factory.
+
+### Legacy Page Object Objects
+
+Legacy object page objects are simple objects.  What you define is what you get.
+
+```js
+// legacy page object as an object in MyLegacyPage.js
+
+module.exports = {
+
+  // can contain anything you want;
+  // this is the object you get back when
+  // calling the page object factory function
+
+  myPauseMethod: function (browser) {
+
+    // browser (or client) is only available if
+    // you explicitly pass it in when calling
+    browser.pause(1000);
+
+    return this; // return for chaining
+  }
+};
+```
+
+```js
+// test using legacy page object 
+
+module.exports = {
+
+  'legacy page object': function (browser) {
+
+    var myPageObject = browser.page.MyLegacyPage();
+    myPageObject.myPauseMethod(browser); // pauses for 1000 ms
+  }
+};
+```
+
+
+### Legacy Page Object Functions
+
+Using functions with legacy page objects is a little more useful in that a) you get a new instance for each factory call and b) the function defined is called during page object construction with a reference to the "client" or "browser" command API object (allowing you to define methods that have an inherent reference to Nightwatch commands) along with anything else you pass into the factory call.
+
+```js
+// legacy page object as a function in MyLegacyPage.js
+
+// browser is automatic, anything following is from factory call
+module.exports = function (browser, logoSelector) {
+
+  var myLogoX = 10;
+  var myLogoY = 10;
+
+  this.myMoveToLogo = function () {
+    browser.moveToElement(logoSelector, myLogoX, myLogoY);
+  }
+
+  // `this` is the context of a new object
+  // representing what is returned from the factory
+  // unless you explicitly return something else
+};
+
+```
+
+```js
+// test using legacy page object from function
+
+module.exports = {
+
+  'legacy page function': function (browser) {
+
+    var myPageObject = browser.page.MyPageLegacy('.my-logo');
+
+    myPageObject.myMoveToLogo();
+    browser.mouseButtonClick(1); // clicks '.my-logo'
+  }
+};
+```
