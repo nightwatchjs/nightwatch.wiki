@@ -23,7 +23,7 @@ Enhanced page object modules are identified through object exports having one or
 | Name | Type | Description |
 |---|---|---|
 | `commands` | Array | [Optional] A list of objects containing functions to represent methods added to the page object instance. Also see [Enhanced Page Object Commands](#enhanced-page-object-commands). |
-| `elements` | Object | [Required if not using `sections`] An object of named element definitions (see [Enhanced Module Element Members](#enhanced-module-element-members)) to be used as element selectors within element commands called from the page object. |
+| `elements` | Object\|Array | [Required if not using `sections`] An object, or array of objects, of named element definitions (see [Enhanced Module Element Members](#enhanced-module-element-members)) to be used as element selectors within element commands called from the page object. |
 | `props` | Object\|Function | [Optional] An object or a function returning an object representing a container for user variables.  Props objects are copied directly into the `props` property of the page object instance.  Values stored within the props object don't have to worry about possible collisions with command functions. |
 | `sections` | Object | [Required if not using `elements`] An object of named sections definitions (see [Enhanced Module Section Members](#enhanced-module-section-members)) defining the sections within the page object. |
 | `url` | string\|Function | [Optional] A url or function returning a url to be used in a `url()` command when the page's `navigate()` method is called. |
@@ -58,7 +58,7 @@ sections: {
 | Name | Type | Description |
 |---|---|---|
 | `commands` | Array | [Optional] _Same as module root._ |
-| `elements` | Object | [Optional] _Same as module root._ |
+| `elements` | Object\|Array | [Optional] _Same as module root._ |
 | `locateStrategy` | string | [Optional] _Same as Element._ |
 | `props` | Object\|Function | [Optional] _Same as module root._ |
 | `sections` | Object | [Optional] _Same as module root._ |
