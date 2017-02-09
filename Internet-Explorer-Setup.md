@@ -32,7 +32,7 @@ For 64-bit Windows installations, the key is `HKEY_LOCAL_MACHINE\SOFTWARE\Wow643
 
 ### IE-specific DesiredCapabilities
 
-A list of IE-specific capabilites that can be specified inside the `desiredCapabilities` dictionary can be found [**here**](https://code.google.com/p/selenium/wiki/DesiredCapabilities#IE_specific).
+A list of IE-specific capabilites that can be specified inside the `desiredCapabilities` dictionary can be found [**here**](https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities#ie-specific).
 
 ### Command Line Switches
 
