@@ -258,6 +258,17 @@ Let's rundown of how this set of commands would play out in a test case, startin
 
 Callbacks (inline), like the commands themselves, are executed in the same order they're read in the code.  So even though the `perform()` command itself is added to the queue before the `text2` defining `getValue()` call is, its callback doesn't execute until after `text2` has been defined in that `getValue()`'s callback.
 
+### Setting a breakpoint to inspect a page in browser
+Sometimes it is important to inspect a page in browser in the middle of a test case run. For example, to verify used selectors.
+To pause execution at the right moment set a breakpoint inside a callback:
+
+```js
+browser.perform(function () {
+    console.log('dummy statement'); // install a breakpoint here
+  });
+```
+
+
 ### Custom Commands in the Command Queue
 
 When you create a custom Nightwatch command, either in its function or class-based form, the code in that command is automatically deferred and executed during command queue traversal rather than being called when the command function is called in the test code.  This acts as if the code is automatically wrapped in a `perform()`.
