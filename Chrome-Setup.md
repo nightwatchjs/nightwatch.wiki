@@ -38,6 +38,21 @@ A full list of command line switches for Chrome is available [**here**](http://p
   }
 }
 ```
+### User Preferences
+Similar to the command line switches above, it's possible to configure Chrome user preferences. For example, the following chunk of `nightwatch.json` disables the browser's password manager feature:
+```js
+"desiredCapabilities" : {
+  "browserName" : "chrome",
+  "javascriptEnabled" : true,
+  "acceptSslCerts" : true,
+  "chromeOptions" : {
+    "prefs" : {
+      "credentials_enable_service" : false,
+      "profile.password_manager_enabled" : false
+    }
+  }
+}
+```
 
 ### Chrome running in a Docker container
 If you happen to be running Chrome inside a [Docker](https://www.docker.com/) container, remember to also include this in your `desiredCapabilities` otherwise the Chromedriver will have problems accessing the Chrome binary.
