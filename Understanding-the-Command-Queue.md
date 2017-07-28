@@ -334,6 +334,7 @@ module.exports = {
     myPageObject.myCommand();
     myPageObject.myQueuedCommand();
     console.log('Called page object commands');
+  }
 };
 
 // Output:
