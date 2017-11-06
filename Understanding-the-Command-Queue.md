@@ -50,7 +50,7 @@ http.request({
 });
 ```
 
-The non-blocking, asynchronous nature of Selenium-based commands, or even other asynchronous commands like `pause()` (effectively a command wrapper for `setTimeout()`) means that for operations like this to run in sequence, they must wait for the completion of the previous. The susinct, chainable command API of Nightwatch doesn't force this requirement on you, instead handling it internally through the inner workings of the command queue.  It acts as a cache saving off the operations you wish to perform until after the test function completes at which point, it runs them each in sequence asynchronously.
+The non-blocking, asynchronous nature of Selenium-based commands, or even other asynchronous commands like `pause()` (effectively a command wrapper for `setTimeout()`) means that for operations like this to run in sequence, they must wait for the completion of the previous. The succinct, chainable command API of Nightwatch doesn't force this requirement on you, instead handling it internally through the inner workings of the command queue.  It acts as a cache saving off the operations you wish to perform until after the test function completes at which point, it runs them each in sequence asynchronously.
 
 ```js
 // command queue execution pseudo code
