@@ -19,8 +19,5 @@ You can now use Safari as you would any other browser; just set the `browserName
 ### Safari specific capabilities
 See the [DesiredCapabilities](https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities) page over at the Selenium Project for [Safari](https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities#safari-specific) specific capability options.
 
-### Safari Driver
-More info about the Safari Driver can be found on the [SafariDriver office page](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver).
-
 [1]: http://selenium-release.storage.googleapis.com/index.html
 [2]: https://github.com/SeleniumHQ/selenium/issues/2725
