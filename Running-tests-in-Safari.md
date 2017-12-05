@@ -1,6 +1,8 @@
 ### Getting started
 
-Starting with Selenium 2.45.0, the SafariDriver acts as an extension to the Safari browser which can be downloaded [here][1]. The name is 'SafariDriver.safariextz', download the one from the version folder that matches the version of Selenium you're using. 
+As of Safari 10, if you have Safari installed the `safaridriver` will be installed in your OS too, nothing extra to install. Support for the legacy `safaridriver` has been removed in recent versions of Selenium, tracked [here][2].
+
+In previous versions after Selenium 2.45.0, the SafariDriver acts as an extension to the Safari browser which can be downloaded [here][1]. The name is 'SafariDriver.safariextz', download the one from the version folder that matches the version of Selenium you're using. 
 
 Now, open Safari and from the File menu choose `Open File` and point Safari to the SafariDriver extension package you just downloaded. Make sure it's enabled (should be by default).
 
@@ -20,4 +22,4 @@ See the [DesiredCapabilities](https://github.com/SeleniumHQ/selenium/wiki/Desire
 ### Safari Driver
 More info about the Safari Driver can be found on the [SafariDriver office page](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver).
 
-[1]: http://selenium-release.storage.googleapis.com/index.html
+[1]: http://selenium-release.storage.googleapis.com/index.htmlhttps://github.com/SeleniumHQ/selenium/issues/2725
