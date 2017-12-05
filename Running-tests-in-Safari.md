@@ -22,4 +22,5 @@ See the [DesiredCapabilities](https://github.com/SeleniumHQ/selenium/wiki/Desire
 ### Safari Driver
 More info about the Safari Driver can be found on the [SafariDriver office page](https://github.com/SeleniumHQ/selenium/wiki/SafariDriver).
 
-[1]: http://selenium-release.storage.googleapis.com/index.htmlhttps://github.com/SeleniumHQ/selenium/issues/2725
+[1]: http://selenium-release.storage.googleapis.com/index.html
+[2]: https://github.com/SeleniumHQ/selenium/issues/2725
