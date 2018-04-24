@@ -1,5 +1,11 @@
 Welcome to the Nightwatch.js wiki. Here you can find guides or tutorials regarding specific details of using Nightwatch.
 
+### Upgrade Guides
+* [Migrating to Nightwatch 1.0](https://github.com/nightwatchjs/nightwatch/wiki/Migrating-to-Nightwatch-1.0)
+
+***
+The information contained below is, at this point, designated for previous Nightwatch versions (`v0.9` and below) and hasn't been yet properly updated; it might not be complete or accurate with latest major version - `v1.0`.
+
 ### Browser specific settings
 * [Chrome Setup](https://github.com/beatfactor/nightwatch/wiki/Chrome-Setup)
 * [Internet Explorer Setup](https://github.com/beatfactor/nightwatch/wiki/Internet-Explorer-Setup)
@@ -21,5 +27,3 @@ Welcome to the Nightwatch.js wiki. Here you can find guides or tutorials regardi
 
 * [[Page Object API]]
 * [[Understanding the Command Queue]]
-
-### Vision 2017
