@@ -17,8 +17,8 @@ Below is a list of potentially breaking changes in version 1.0 and deprecated fu
 
 ## Deprecated
 ### nightwatch.json
-- selenium_host -> use webdriver.webdriver_host
-- selenium_port -> use webdriver.webdriver_port
+- selenium_host -> use webdriver.host
+- selenium_port -> use webdriver.port
 - use_ssl -> use webdriver.ssl
 - proxy -> use webdriver.proxy
 - request_timeout_options -> use webdriver.timeout_options
