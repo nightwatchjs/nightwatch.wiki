@@ -15,6 +15,9 @@ Below is a list of potentially breaking changes in version 1.0 and deprecated fu
 ### Folder/File Name Filtering
 - behaviour of `filter` and `exclude` properties has changed; if both are specified, `exclude` is now applied on the matches from `filter`.
 
+### Custom Commands
+- behaviour of custom commands called with page object selectors (ie. `@mySelector`) has changed; before you would receive a string with the selector, now you will receive an object. For more info check [issue #1237](https://github.com/nightwatchjs/nightwatch/issues/1237)
+
 ## Deprecated
 ### nightwatch.json
 - selenium_host -> use webdriver.host
