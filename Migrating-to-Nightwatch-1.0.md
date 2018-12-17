@@ -1,5 +1,17 @@
 Below is a list of potentially breaking changes in version 1.0 and deprecated functionality which was removed. All attempts have been made to ensure a complete and accurate list, but there might be things which we overlooked.
 
+### Configuration
+
+The default value of `default_path_prefix` is no longer `/wd/hub`. You may need to add a new configuration option to your `nightwatch.conf.js` configuration file if you see errors like `An occurred error while retrieving a new session`:
+
+```js
+{
+    webdriver: {
+        default_path_prefix: '/wd/hub'
+    }
+}
+```
+
 ### Test Hooks
 - removed `this.client` from after/afterEach hooks - use the `client` argument
 - after/afterEach currentTest.name is the name of the last test (it used to be null in after()).
