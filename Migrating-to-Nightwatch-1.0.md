@@ -44,8 +44,6 @@ See also http://nightwatchjs.org/gettingstarted#test-settings.
 
 ## Deprecated
 ### nightwatch.json
-- selenium_host -> use webdriver.host
-- selenium_port -> use webdriver.port
 - use_ssl -> use webdriver.ssl
 - proxy -> use webdriver.proxy
 - request_timeout_options -> use webdriver.timeout_options
