@@ -1,9 +1,19 @@
 Below is a list of potentially breaking changes in version 1.0 and deprecated functionality which was removed. All attempts have been made to ensure a complete and accurate list, but there might be things which we overlooked.
 
-### Configuration
+### Using a remote Selenium Server
 
-The default value of `default_path_prefix` is no longer `/wd/hub`. You may need to add a new configuration option to your `nightwatch.json` configuration file if you see errors like `An occurred error while retrieving a new session`:
+When using a remote Selenium server (or when selenium server is not managed by nightwatch) or a cloud testing service (such as BrowserStack), the `selenium_host` / `selenium_port` properties need to be set accordingly, like below:
 
+```js
+"test_settings" : {
+    "default" : {
+      "selenium_host": "hub-cloud.browserstack.com",
+      "selenium_port": 80
+    }
+  }
+```
+
+Another option is to set the `default_path_prefix` to `/wd/hub`.
 ```js
 {
     webdriver: {
@@ -11,6 +21,8 @@ The default value of `default_path_prefix` is no longer `/wd/hub`. You may need 
     }
 }
 ```
+
+See also http://nightwatchjs.org/gettingstarted#test-settings.
 
 ### Test Hooks
 - removed `this.client` from after/afterEach hooks - use the `client` argument
