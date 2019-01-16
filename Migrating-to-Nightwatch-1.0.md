@@ -57,7 +57,7 @@ See also http://nightwatchjs.org/gettingstarted#test-settings.
 - dismiss_alert
 - accept_alert
 - window_handle
-- window_handles
+- window_handles: replaced by windowHandles
 - execute_async
 
 **Test Hooks:**
