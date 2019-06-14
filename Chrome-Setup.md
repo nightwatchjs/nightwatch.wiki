@@ -3,14 +3,11 @@ Running tests in Chrome is possible with the aid of ChromeDriver.
 ### Getting started
 **1. Download ChromeDriver** - download the latest version of the ChromeDriver for your platform from the [Downloads page](http://chromedriver.storage.googleapis.com/index.html).
 
-**2. Configure the path** - either add the path to the ChromeDriver binary to the system PATH or set the location in your `nightwatch.json`, under the selenium options like so:
+**2. Configure the path** - Set the location of the ChromeDriver binary in your `nightwatch.json`, under the webdriver options like so:
 
 ```js
-"selenium" : {
-  ...
-  "cli_args" : {
-    "webdriver.chrome.driver" : "/path/to/chromedriver"
-  }
+"webdriver" : {
+  "server_path" : "/path/to/chromedriver"
 }
 ```
 
