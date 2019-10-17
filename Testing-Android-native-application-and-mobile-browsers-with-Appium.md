@@ -161,7 +161,7 @@ $ appium
 Open another terminal and type following:
 
 ```js
-npx nightwatch ./nightwatch.json ./examples/tests/calc.js --tag androidBrowser -e androidBrowser
+$ npx nightwatch ./nightwatch.json ./examples/tests/calc.js --tag androidBrowser -e androidBrowser
 ```
 ### Done
 Test was paased and we received following results:
