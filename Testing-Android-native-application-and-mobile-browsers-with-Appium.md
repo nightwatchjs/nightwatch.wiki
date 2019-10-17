@@ -4,7 +4,7 @@
 
 **2. Configure the Appium host and port** - Set values in your `nightwatch.json`, inside "test_settings" section like so:
 
-```js
+```json
   "test_settings" : {
     "androidNative":{
 	"selenium_start_process": false,
@@ -15,7 +15,7 @@
 ### Android Capabilities
 This is a list of necessary Android desired capabilities:
 
-```js
+```json
       "desiredCapabilities": {
         "automationName":"Appium",
         "browserName":"",
@@ -50,12 +50,12 @@ module.exports = {
 
   'Add two numbers' : function (client) {
     client
-		.useXpath()
-		.click('//android.widget.Button[@resource-id="com.google.android.calculator:id/digit_5"]')
-		.click('//android.widget.Button[@resource-id="com.google.android.calculator:id/op_add"]')
-		.click('//android.widget.Button[@resource-id="com.google.android.calculator:id/digit_5"]')
-		.click('//android.widget.Button[@resource-id="com.google.android.calculator:id/eq"]')
-		.assert.containsText('//android.widget.TextView[@resource-id="com.google.android.calculator:id/result"]', '10')
+      .useXpath()
+      .click('//android.widget.Button[@resource-id="com.google.android.calculator:id/digit_5"]')
+      .click('//android.widget.Button[@resource-id="com.google.android.calculator:id/op_add"]')
+      .click('//android.widget.Button[@resource-id="com.google.android.calculator:id/digit_5"]')
+      .click('//android.widget.Button[@resource-id="com.google.android.calculator:id/eq"]')
+      .assert.containsText('//android.widget.TextView[@resource-id="com.google.android.calculator:id/result"]', '10')
     client.end();
   }
 };
@@ -69,12 +69,12 @@ appium
 
 Open another terminal and type following:
 
-```js
-npx nightwatch .\nightwatch.json .\examples\tests\calc.js --tag androidNative -e androidNative
+```sh
+$ npx nightwatch ./nightwatch.json ./examples/tests/calc.js --tag androidNative -e androidNative
 ```
 ### Done
 Test was paased and we received following results:
-```js
+```sh
 [Calc] Test Suite
 =================
 Running:  Add two numbers
@@ -148,21 +148,25 @@ module.exports = {
   }
 };
 ```
+
 ### Execute test
 Open a terminal to run Appium sever, we installed the Appium server via npm, so we ran server by this command:
-```js
-appium
+
+```sh
+$ appium
 ```
+
 *This will run the Appium server on localhost:4723.
 
 Open another terminal and type following:
 
 ```js
-npx nightwatch .\nightwatch.json .\examples\tests\calc.js --tag androidBrowser -e androidBrowser
+npx nightwatch ./nightwatch.json ./examples/tests/calc.js --tag androidBrowser -e androidBrowser
 ```
 ### Done
 Test was paased and we received following results:
-```js
+
+```sh
 [Google] Test Suite
 ===================
 Running:  Demo test Google
