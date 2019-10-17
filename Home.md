@@ -17,7 +17,8 @@ Welcome to the Nightwatch.js wiki. Here you can find guides or tutorials regardi
 * [Debugging Nightwatch tests in Visual Studio](https://github.com/nightwatchjs/nightwatch/wiki/Debugging-Nightwatch-tests-in-Visual-Studio)
 
 ### Walkthrough  
-* [[Windows Quick-Start Guide]](https://github.com/nightwatchjs/nightwatch/wiki/Windows-Quick-Start)
+* [Windows Quick-Start Guide](https://github.com/nightwatchjs/nightwatch/wiki/Windows-Quick-Start)
+* [Appium - Testing Android Native Apps](https://github.com/nightwatchjs/nightwatch/wiki/Testing-Android-native-application-and-mobile-browsers-with-Appium)
 
 ### Additional Documentation
 
