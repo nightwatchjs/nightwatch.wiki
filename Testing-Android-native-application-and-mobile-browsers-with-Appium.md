@@ -1,8 +1,11 @@
 ## Testing Android native application 
 ### Getting started
 **1. Download Appium** - install the latest version of the Appium for your platform from the [NPM](https://www.npmjs.com/package/appium).
+
 **2. Download Android SDK tools** - install the latest version of the Android SDK tools for your platform from the [Android SDK tools](https://developer.android.com/studio/releases/platform-tools).
+
 **3. Download JDK** - install the latest version of the Java Development Kit for your platform from the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html).
+
 **4. Configure the Appium host and port** - Set values in your `nightwatch.json`, inside "test_settings" section like so:
 
 ```json
@@ -88,9 +91,13 @@ OK. 1 assertions passed. (6.628s)
 ## Running test in Android Chrome mobile browser  
 ### Getting started
 **1. Download Appium** - install the latest version of the Appium for your platform from the [NPM](https://www.npmjs.com/package/appium).
+
 **2. Download Android SDK tools** - install the latest version of the Android SDK tools for your platform from the [Android SDK tools](https://developer.android.com/studio/releases/platform-tools).
+
 **3. Download JDK** - install the latest version of the Java Development Kit for your platform from the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html).
+
 **4. Download ChromeDriver** - download the latest version of the ChromeDriver for your platform from the [Downloads page](http://chromedriver.storage.googleapis.com/index.html).
+
 **5. Configure the Appium host and port** - Set values in your `nightwatch.json`, inside "test_settings" section like so:
 
 ```js
