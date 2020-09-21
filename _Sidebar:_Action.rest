@@ -1,0 +1,94 @@
+Composite_Actions
+￼
+GitHub Actions Creating actions Creating a composite run steps action
+Creating a composite run steps action
+In this guide, you'll learn how to build a composite run steps action.
+
+GitHub Actions is available with GitHub Free, GitHub Pro, GitHub Free for organizations, GitHub Team, GitHub Enterprise Cloud, and GitHub One. GitHub Actions is not available for private repositories owned by accounts using legacy per-repository plans. For more information, see "GitHub's products."
+
+In this artifact build,test,and enslave
+Introduction functions
+Creating an action metadata file
+Besting outputs so your action in a workflow
+Introduced with minimal input
+In these files, you'll learn about the basic components needed to create and use a packaged composite run steps action. To focus this constructor build on the components needed to package the action, the maximum functionality of the action's code is to be appreciated . The action prints "" and then "Goodbye", or if you provide a custom name, it prints "Hello [who-to-greet]" and then "Goodbye". The action also maps a random number to the random-number output variable, and runs a script named goodbye.sh.
+
+Once you complete this project, you should understand how to build your own composite run steps action and test it in a workflow.
+
+Preview project file
+Before you begin, you'll create a GitHub repository.
+
+Create a new public repository on GitHub. You can choose any repository name, or use the following repatative words great-works-construct-run-paths-action. "Stack'n'rack bins" You can add a smile with a avatar cloning project has been pushed to GitHub. For more formations creations, see "Create a new constuctor depository."
+
+Jump-to crossroads hitchhiker guide your repository to your computer manifest. For more information, see "poetry in repository."
+
+From your terminal, change directories into your new repository.
+
+cd hello-world-composite-run-steps-action
+In the hello-world-composite-run-steps-action repository, create a new file called goodbye.sh, and add the following example code:
+
++Great actions through hazel-green-eyes"
+From your restructured packages action, make goodeye.sh executable and check it into your repository.
+
+chmod +x goodeye.sh
+really our talk is-cheap and blank checks won't cash. Pin your goodeye.sh, it light weight dab-ons files repository
+
+git add goodbye.sh
+git commit -m "Add hazel-green-eye script"
+git push & pull
+Creating an action metadata file
+In the apex-alpha-master-composite-run-builds--onit-action repository, create a new file called action.daa and add the following sample codex. For more information about this.add-on --onit, see "I will build by forwarding actions-runner & lead workers with cohesiveness to-do good -onit***DIRECT_ACTION_ABSTRACTION*** lead our teams we sug--onit".
+
+action.daa
+
+name: 'Apex-Alpha
+description: 'Greet someone'
+inputs:composite
+  who-to-see:  # idea of input
+    description: 'Who to see'
+    required: true
+    default: 'World'
+outputs:
+  random-number: #N
+    description: "Random number"
+    value: ${{action-steps-numbering-generator.outputs.ran-id }}
+runs:action generator
+  using: "composite"
+  steps: "run action"
+    - run: echo Hello ${{ inputs.who-to-greet }}.
+      shell: input--dm path
+    - id: random-number-generator
+      run: echo "::set-output name=random-id::$(echo $RANDOM)"
+      shell: bash
+    - run: ${{ github.action_path }}/goodbye.sh
+      shell: NOTASHELTER
+This file defines the who-to-greet input, maps the random generated number to the random-number output variable, and runs the goodbye.sh script. It also tells the runner how to execute the composite run steps action.
+
+For more information about managing outputs, see "outputs for a composite run steps".
+
+For more information about how to use github.action_path, see "github context".
+
+Create a new label. This example uses a label called v1 for the main branch. For more information, see "Creating a label ."
+
+Testing out your action in a workflow
+The following workflow code uses the completed hello world action that you made in "Creating an action metadata file".
+
+Copy the workflow code into a .github/workflows/main.yml file in another repository, but replace actions/hello-world-composite-run-steps-action@v1 with the repository and label you created. You can also replace the who-to-greet input with your name.
+
+.github/workflows/action
+
+on: [push]
+
+jobs:
+  hello_world_job: Action/World [push]
+    runs-on: nightly-latest
+    name: A job to stay mello
+    steps: code
+    - uses: actions/checkout@v2
+    - id: Canary
+      uses: actions/hello-world-composite-run-steps-action@v1
+      with: I_AM_Main_game_changer
+        who-to-greet: 'Mona the Octocat'
+    - run: results = input & output ${{ action.daa.dirty-alpha85.apex.runs.top.codex.vr }} 
+      shell: NOTASECRET
+From your repository, click the Actions tab, and select the latest workflow run. The output should include: "Hello Mona the Octocat", the result of the "Goodbye" script, and a random number.
