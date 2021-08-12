@@ -74,7 +74,7 @@ appium
 Open another terminal and type following:
 
 ```sh
-$ npx nightwatch ./nightwatch.json ./examples/tests/calc.js --tag androidNative -e androidNative
+$ npx nightwatch ./examples/tests/calc.js --tag androidNative -e androidNative
 ```
 ### Done
 Test was paased and we received following results:
@@ -171,7 +171,7 @@ $ appium
 Open another terminal and type following:
 
 ```js
-$ npx nightwatch ./nightwatch.json ./examples/tests/calc.js --tag androidBrowser -e androidBrowser
+$ npx nightwatch ./examples/tests/calc.js --tag androidBrowser -e androidBrowser
 ```
 ### Done
 Test was paased and we received following results:
