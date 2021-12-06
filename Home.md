@@ -1,7 +1,7 @@
 Welcome to the Nightwatch.js wiki. Here you can find guides or tutorials regarding specific details of using Nightwatch.
 
 ### Upgrade Guides
-* [Migrating to Nightwatch 1.0](https://github.com/nightwatchjs/nightwatch/wiki/Migrating-to-Nightwatch-1.0)
+* [Migrating to Nightwatch 2.0](https://github.com/nightwatchjs/nightwatch/wiki/Migrating-to-Nightwatch-2.0)
 
 ### Browser specific settings
 * [Chrome Setup](https://github.com/nightwatchjs/nightwatch/wiki/Chrome-Setup)
