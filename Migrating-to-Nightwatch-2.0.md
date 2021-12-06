@@ -7,12 +7,19 @@ When using ES6 async/await test cases, the result value of Nightwatch commands d
 
 ## Element locate errors:
 Changes in the result object:
-- contains an error property which is an Error object instance
-- no longer contains httpStatusCode property
-- no longer contains value property
+- contains an `error` property which is an Error object instance
+- no longer contains `httpStatusCode` property
+- no longer contains `value` property
 
 ## Dependencies
 - removed `proxy-agent` as dependency since it was frequently causing dependency issues; the [proxy-agent](https://www.npmjs.com/package/proxy-agent) package can be installed separately from NPM and used in the same way.
+
+## Other
+- removed .startWebDriver() / .stopWebDriver() from the CLI Runner since the Webdriver service is now managed by the `selenium-webdriver`.
+See https://github.com/nightwatchjs/nightwatch/issues/2918
+
+- remove setting `webdriver.use_legacy_jsonwire`
+- removed event `nightwatch:finished` from main client instance
 
 ## Deprecated
 TBA
