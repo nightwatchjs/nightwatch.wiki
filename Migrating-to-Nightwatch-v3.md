@@ -15,7 +15,7 @@ To migrate your existing project to Nightwatch v3:
 
 ## FAQs
 
-### Type not working properly?
+### Types not working properly?
 
 After following the above steps, if your types are not working as they should with Nightwatch v3, it's possible that your IDE is picking up types from someplace else (some other project you might have in the same directory as your current project, or from some cache), or not picking up the types at all. You can verify this by doing `cmd`/`ctrl` + `click` on any Nightwatch type and then looking at the path of the opened type declaration file.
 
@@ -34,4 +34,4 @@ If you still face issues, please feel free to reach out to us on the #typescript
 
 ## See also
 
-- [Page objects with Nightwatch v3.x](https://github.com/nightwatchjs/nightwatch/wiki/Page-objects-with-Nightwatch-v3)
+- [Page objects with Nightwatch v3 (TypeScript)](https://github.com/nightwatchjs/nightwatch/wiki/Page-objects-with-Nightwatch-v3-(TypeScript))
