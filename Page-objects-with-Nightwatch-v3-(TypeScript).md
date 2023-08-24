@@ -1,4 +1,4 @@
-Nightwatch v3.1 has much better TypeScript support for Page Objects. In order to make full use of it, follow the below steps:
+Nightwatch v3 has much better TypeScript support for Page Objects. In order to make full use of it, follow the below steps:
 
 - For this doc, we'll consider that you have the folder structure for Nightwatch tests as follows:
   ```
@@ -141,6 +141,6 @@ If you're using the root `tsconfig.json` file to compile your code and can't add
 
 But make sure that the "files" property is still present in the root `tsconfig.json`.
 
-#### Should I remove the "compilerOptions" from `nightwatch/tsconfig.json` if they're the same as my root `tsconfig.json`
+#### Should I remove the "compilerOptions" from `nightwatch/tsconfig.json` if they're the same as my root `tsconfig.json`?
 
 Ideally, you should not remove or modify any config present in "compilerOptions" from `nightwatch/tsconfig.json` file, unless you absolutely need to. These are the best possible configs that are used by `ts-node` while running Nightwatch tests and changing these might affect your test runs.
