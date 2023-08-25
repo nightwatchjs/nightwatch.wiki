@@ -93,6 +93,7 @@ There are two ways to let TypeScript know of the type for `myPage`:
 
       ```ts
       // types/nightwatch.d.ts
+      import 'nightwatch';
       import {MyPage} from '../path/to/myPage.ts';
       
       declare module 'nightwatch' {
@@ -128,7 +129,7 @@ There are two ways to let TypeScript know of the type for `myPage`:
 
 ## FAQs
 
-#### Can't change the "include" setting in root `tsconfig.json`
+#### 1. Can't change the "include" setting in root `tsconfig.json`
 
 If you're using the root `tsconfig.json` file to compile your code and can't add test directory to the "include" property, create a new tsconfig.json file in the directory where your tests are present and set it to the following:
 ```jsonc
@@ -141,6 +142,6 @@ If you're using the root `tsconfig.json` file to compile your code and can't add
 
 But make sure that the "files" property is still present in the root `tsconfig.json`.
 
-#### Should I remove the "compilerOptions" from `nightwatch/tsconfig.json` if they're the same as my root `tsconfig.json`?
+#### 2. Should I remove the "compilerOptions" from `nightwatch/tsconfig.json` if they're the same as my root `tsconfig.json`?
 
 Ideally, you should not remove or modify any config present in "compilerOptions" from `nightwatch/tsconfig.json` file, unless you absolutely need to. These are the best possible configs that are used by `ts-node` while running Nightwatch tests and changing these might affect your test runs.
