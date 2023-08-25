@@ -89,7 +89,7 @@ There are two ways to let TypeScript know of the type for `myPage`:
    });
    ```
 2. The second and the correct way of achieving this (which wouldn't require you to assert the type of the page object every time you use it) would be the following:
-   - Create a `types/nightwatch.d.ts` file in the root of your project, and declare the types for your page-objects in it:
+   - Create a `types/nightwatch.d.ts` file in the root of your project, and declare the types for your page objects in it:
 
       ```ts
       // types/nightwatch.d.ts
@@ -102,7 +102,7 @@ There are two ways to let TypeScript know of the type for `myPage`:
         }
       }
       ```
-   - Go to `tsconfig.json` file present in the root of your project, and `"files"` and `"include"` properties to it:
+   - After creating the above file, the type errors in your test file should go away. If they don't, go to `tsconfig.json` file present in the root of your project, and add `"files"` and `"include"` properties to it:
 
       ```jsonc
       // tsconfig.json
