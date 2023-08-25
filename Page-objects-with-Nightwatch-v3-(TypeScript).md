@@ -94,7 +94,7 @@ There are two ways to let TypeScript know of the type for `myPage`:
       ```ts
       // types/nightwatch.d.ts
       import 'nightwatch';
-      import {MyPage} from '../path/to/myPage.ts';
+      import {MyPage} from '../nightwatch/pages/myPage';
       
       declare module 'nightwatch' {
         interface NightwatchCustomPageObjects {
