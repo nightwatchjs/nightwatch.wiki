@@ -34,3 +34,21 @@ The project will take approximately 5-6 months to complete.
 | June | Start with updating Nightwatch API docs to ensure that they are accurate and up-to-date with all examples working. |
 
 ### Project Budget
+
+| **Budget item** | **Amount** | **Running total** |
+|-----------------|------------|-------------------|
+| Technical writer | $5000 | $5000 |
+| TOTAL | | $5000 |
+
+### Skills needed
+
+The ideal candidate should have the following skills:
+* Excellent written and verbal communication skills
+* Experience in technical writing and documentation
+* Familiarity with markup languages such as Markdown or reStructuredText
+* Comfortable with Git, Github and pull request-driven workflows
+* Ability to work independently and collaborate effectively with the mentor and project team
+
+### Volunteers
+
+[@garg3133](https://github.com/garg3133) and [@AutomatedTester](https://github.com/AutomatedTester) would be the main point of contact for this project and can be easily found on our [Discord community server](https://discord.com/invite/SN8Da2X). They will be providing any help and mentorship needed during the program.
