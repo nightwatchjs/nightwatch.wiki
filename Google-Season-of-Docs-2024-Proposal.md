@@ -41,9 +41,10 @@ We are looking for a technical writer with the following skills:
 Being an open-source project with an active community around it, we rely on our queries or support requests raised in the community as well as certain analytics to measure the success of a project. For this particular project, we'll measure our success on the following basis:
 
 * The content as well as the examples in the Guide and API docs of Nightwatch.js are accurate and up-to-date, resulting in minimal complaints from the users.
-* Reduction in the queries raised by the users because they were unable to understand from the documentation.
+* Reduction in the queries raised by users that could have been easily answered by proper documentation.
 * Reduction in the support requests where users get stuck while trying out a new feature.
 * Increased adoption of the new features shipped by Nightwatch.js in the past few years, measured using analytics.
+* Increase in number of daily visitors to the Nightwatch.js Guide and API docs.
 
 ### Timeline
 
