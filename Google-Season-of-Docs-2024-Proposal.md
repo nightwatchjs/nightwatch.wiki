@@ -27,6 +27,14 @@ With Google Season of Docs, the main goal of this project is to improve the docu
 * Develop a style guide to ensure consistency across all documentation
 * Publish a few blogs to tackle the major pain-points of users
 
+### Benefits
+
+This project will benefit Nightwatch.js and its users in several ways:
+* Users will have access to comprehensive, up-to-date documentation that will help them get started with the project and use it effectively.
+* Contributors will have a better understanding of the project and how to contribute to it, which will help to increase the number and quality of contributions.
+* The project will become more accessible to new users and contributors, which will help to grow the community and increase the project's impact.
+* The project team will have a comprehensive and consistent set of documentation, which will make it easier to maintain and update the documentation in the future.
+
 ### Skills required
 
 We are looking for a technical writer with the following skills:
